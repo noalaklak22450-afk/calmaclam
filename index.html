@@ -3,172 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seizure Notice</title>
+    <title>Domain Seized</title>
     <style>
         body {
             margin: 0;
-            padding: 0;
-            background-color: #d4d4d4;
-            color: #111111;
-            font-family: Georgia, "Times New Roman", Times, serif;
-        }
-        .top-bar {
-            background-color: #0b1f3a;
-            color: #ffffff;
-            padding: 10px 24px;
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 0.78rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            border-bottom: 4px solid #8b0000;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-        .page {
-            max-width: 820px;
-            margin: 40px auto;
+            padding: 40px 20px;
             background-color: #ffffff;
-            border: 1px solid #999999;
-            padding: 50px 60px;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
             box-sizing: border-box;
         }
-        .header {
-            text-align: center;
-            border-bottom: 2px solid #0b1f3a;
-            padding-bottom: 25px;
-            margin-bottom: 30px;
-        }
-        .logo {
-            width: 110px;
-            height: 110px;
-            object-fit: cover;
-            border: 1px solid #333333;
-            margin-bottom: 18px;
-        }
-        .agency {
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 0.9rem;
-            font-weight: bold;
-            letter-spacing: 2px;
-            color: #0b1f3a;
-            text-transform: uppercase;
-            margin-bottom: 10px;
-        }
-        h1 {
-            font-size: 1.75rem;
-            font-weight: bold;
-            color: #8b0000;
-            margin: 0;
-            line-height: 1.3;
-            text-transform: uppercase;
-        }
-        .warning {
-            background-color: #f9f2f2;
-            border: 2px solid #8b0000;
-            padding: 16px 20px;
-            margin: 28px 0;
-            text-align: center;
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 1rem;
-            font-weight: bold;
-            color: #6b0000;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-        .details {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 25px 0 30px;
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 0.88rem;
-        }
-        .details td {
-            border: 1px solid #bbbbbb;
-            padding: 10px 14px;
-            vertical-align: top;
-        }
-        .details td.label {
-            width: 30%;
-            background-color: #f0f0f0;
-            font-weight: bold;
-            color: #222222;
-            text-transform: uppercase;
-        }
-        .legal-text {
-            font-size: 0.95rem;
-            line-height: 1.65;
-            color: #222222;
-            text-align: justify;
-            margin-bottom: 30px;
-        }
-        .footer {
-            border-top: 1px solid #999999;
-            padding-top: 14px;
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 0.75rem;
-            color: #555555;
+        .seals {
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 35px;
             flex-wrap: wrap;
-            gap: 8px;
         }
-        @media (max-width: 640px) {
-            .page {
-                margin: 15px;
-                padding: 25px 20px;
+        .seals img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+        }
+        .notice-box {
+            background-color: #000000;
+            color: #ff0000;
+            max-width: 780px;
+            width: 100%;
+            padding: 36px 40px;
+            text-align: center;
+            box-sizing: border-box;
+            line-height: 1.5;
+            font-size: 1.25rem;
+            font-weight: bold;
+        }
+        .notice-box p {
+            margin: 0 0 24px 0;
+        }
+        .notice-box p:last-child {
+            margin-bottom: 0;
+        }
+        @media (max-width: 600px) {
+            .seals img {
+                width: 120px;
+                height: 120px;
             }
-            h1 {
-                font-size: 1.35rem;
+            .notice-box {
+                padding: 25px 20px;
+                font-size: 1.05rem;
             }
         }
     </style>
 </head>
 <body>
-    <div class="top-bar">
-        <span>Official Notice &mdash; Domain Seizure</span>
-        <span>Case No. IP-2026-0894</span>
+    <div class="seals">
+        <img src="image_3cce74.png" alt="Roblox Department Logo">
     </div>
 
-    <div class="page">
-        <div class="header">
-            <img src="lololo.jpg" alt="Official Seal" class="logo">
-            <div class="agency">Roblox Department of Intellectual Property Enforcement</div>
-            <h1>This Website Has Been Seized by Roblox Departement for Copyright Infrigement</h1>
-        </div>
-
-        <div class="warning">
-            Please Do Not Interact With the Website Owner or Its Staff
-        </div>
-
-        <table class="details">
-            <tr>
-                <td class="label">Status</td>
-                <td>Seized &amp; Restricted Pending Investigation</td>
-            </tr>
-            <tr>
-                <td class="label">Authority</td>
-                <td>Roblox Department &mdash; Copyright &amp; IP Enforcement</td>
-            </tr>
-            <tr>
-                <td class="label">Violation</td>
-                <td>Unauthorized Use / Copyright Infringement</td>
-            </tr>
-            <tr>
-                <td class="label">Date of Action</td>
-                <td>December 26, 2026</td>
-            </tr>
-        </table>
-
-        <p class="legal-text">
-            This domain and its associated services have been disabled pursuant to an active enforcement action regarding alleged copyright infringement and unauthorized distribution of protected intellectual property. All traffic and access records may be logged for investigative purposes. Any attempt to circumvent this restriction or re-host the seized material may result in further legal action.
+    <div class="notice-box">
+        <p>
+            The domain name aetrev.lol has been seized by the Roblox Department
+            for copyright infringement.
         </p>
-
-        <div class="footer">
-            <span>DOCUMENT REF: ENF-2026-0894-S</span>
-            <span>ALL RIGHTS RESERVED</span>
-        </div>
+        <p>
+            PLEASE DO NOT INTERACT WITH THE WEBSITE OWNER OR ITS STAFF.
+        </p>
     </div>
 </body>
 </html>
